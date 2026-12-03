@@ -1,15 +1,15 @@
 {
-  "fetched_utc": "2026-12-02T17:40:54.613273+00:00",
+  "fetched_utc": "2026-12-03T21:40:15.521353+00:00",
   "sources": {
     "ai": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml",
-      "sha256": "264eb0ffa3c81060a2653d5041d83e46831cf7d9b49ba1c924a54383d2d5f5a3",
-      "entries": 219
+      "sha256": "21e7899b1e4928ff9e29cdd601ae02d98041008e7b47e94527d02f9e6485265d",
+      "entries": 223
     },
     "foreign": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
-      "sha256": "8cb16fda74a878e297e0722e7aee6c1a8a284bfa1be413e21cb96a2da3fa1d4b",
-      "entries": 27251
+      "sha256": "7e8daf4e0f3b33d26d3a8df2c6e6cf4d77ff666f1f3dcf0ac2dfd539e8d813be",
+      "entries": 27247
     },
     "cn": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml",
