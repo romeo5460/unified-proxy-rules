@@ -1,18 +1,18 @@
 {
   "version": "2026.11.04.4",
   "files": {
-    "ai.list": "8a825da3e7eb97cae0e4fb5ad0a75df2ac407247354f301f4e84532dc5fbe9db",
-    "ai.yaml": "d9fc3bf867d90316f847d4a0e1e562b634e70bf4abe8fdd19cdfc3e6fe145f26",
-    "cn-ip.list": "26d561310cb443d3c2be12ea35ed38a7d1e941e964fb4e57c2b5fd642b842061",
-    "cn-ip.yaml": "9ee316c3b9114b49e18e6bca039a766cbfeda77e89aeb3d8ce37bfe32f419951",
+    "ai.list": "c83f195ba075ba1c226a3a4117fa061a46ce9041275d2ac540a5ed4cfea4697b",
+    "ai.yaml": "209b460b4672a5687876fa08c7e3f84ed79e5e5207470473f0c041040a3f1b7b",
+    "cn-ip.list": "867b0b9e3a7c85b933f8c08a06e8587e1774b7070db8e9a1b294581e87ea619b",
+    "cn-ip.yaml": "eec1e552789a095e120758fc9e8a8b3b95e7c0dce716b1a66d05255f74ce7a1e",
     "cn.list": "455f6b5f8877d49af4e374b8d8e661f25bc39ad8f689623bd9eee2fde74b2184",
     "cn.yaml": "33137374a8e9e60463ff980f90b8870c092ca6c615ceeee0caa40a07d793d8f2",
     "custom-direct.list": "97d96e69c62a78eaec575decc3231988eb45306d69931c33dd69ae8583496f00",
     "custom-direct.yaml": "114a20e7065165eff91bcfba0d75ab0fcd1aa8da0d4613713eacd181aeadccc4",
     "custom-proxy.list": "58e073c5b18f6d839c2c665bf0907dfba1e5f9772197ba01c8538640eae23da4",
     "custom-proxy.yaml": "b8552b8dab866ded8522b6c180390a6ca96755cc3e2495145a58c09031b20c4b",
-    "foreign.list": "b52177bc728c26ff4917c01cc4ed204f051742cf937c917c70860907b423099b",
-    "foreign.yaml": "87fee74015ea46ff4c27a80f39f20a2c69ff04a9eb0956182d58213d95bafb8a",
+    "foreign.list": "266ebf57dca3cd2be9351b4adf4ae2ff0e50c5ccd068ab8c75d41f1243869db8",
+    "foreign.yaml": "3c5b45b9631f9d38be849c818dea2dad1e9943b20993fa3aef83c3dbd98f05f5",
     "Unified-Shadowrocket.conf": "7b3c797466e4feec902ad8ec8e3a3493d2b03c941e31040d2a3971420eecaa42"
   }
 }

@@ -1,15 +1,15 @@
 {
-  "fetched_utc": "2026-12-10T10:34:59.136659+00:00",
+  "fetched_utc": "2026-12-11T11:39:37.590397+00:00",
   "sources": {
     "ai": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml",
-      "sha256": "6cd31de6a2a3d19e7562f00f58ec6bbeb57c1e1ea4d9480dbc3c338fa9e91911",
-      "entries": 227
+      "sha256": "950d0d23a1eac3c3a0579e86f42fa42978fbbbdff941a369f9fcd3bcbf94aebb",
+      "entries": 229
     },
     "foreign": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
-      "sha256": "6802694655ae7d4859757464afd94e65417e04350b134f22a204b3ffb6b5416a",
-      "entries": 27261
+      "sha256": "5b9aece1a52e6cd3e73f2578e696319abd42929762fa4c8150b71d022d93f937",
+      "entries": 27260
     },
     "cn": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml",
@@ -18,8 +18,8 @@
     },
     "cn-ip": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml",
-      "sha256": "97f98f3752266b1019c4012ae1e6102bc560c7e273a131460464b961c995b48a",
-      "entries": 5402
+      "sha256": "5f0a94bd2f5ca25abcadb27158c9e8f53aee272244db965bdbac5cece581308e",
+      "entries": 5424
     },
     "service-steam": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.yaml",
