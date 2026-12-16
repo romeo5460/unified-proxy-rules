@@ -1,8 +1,8 @@
 {
   "version": "2026.11.04.4",
   "files": {
-    "ai.list": "f9fb5231886885b5874d55c62ba3cec6dd0beb1504f09fc048aacd4257bdc8d7",
-    "ai.yaml": "d1df0efb4f8f93fce4487971a75fedefe9fc62a4949eba186bc00cf4aa7941cb",
+    "ai.list": "2550003a3c8739fa6d40601099a43389d06948d96448ab24b835169e0d011d64",
+    "ai.yaml": "52f505d25ee3960e67dc3f0b76e6f13418a0c9fdac0f4dfb175ab13a45765735",
     "cn-ip.list": "c52eb8379a0df840d842db533dcbb454b81e98281048dd3168730bcd1e91f517",
     "cn-ip.yaml": "19c239a9a608d1b5f1fb5d62ddbcb9bdc21be0ea505ddf68a333404575d13fa7",
     "cn.list": "455f6b5f8877d49af4e374b8d8e661f25bc39ad8f689623bd9eee2fde74b2184",
@@ -11,8 +11,8 @@
     "custom-direct.yaml": "114a20e7065165eff91bcfba0d75ab0fcd1aa8da0d4613713eacd181aeadccc4",
     "custom-proxy.list": "58e073c5b18f6d839c2c665bf0907dfba1e5f9772197ba01c8538640eae23da4",
     "custom-proxy.yaml": "b8552b8dab866ded8522b6c180390a6ca96755cc3e2495145a58c09031b20c4b",
-    "foreign.list": "d692feec3eaec0cb94934456d0211a0e3a86d5a621e0392dce63cc6fe77b15ed",
-    "foreign.yaml": "c3d254a2c5bdc2b1f1130cf11f605732fb6c2a2bdb36944acf84a9501574af89",
+    "foreign.list": "884c90318bd40ce2c874020e4f141f4532639e6d37269a0fdaee21f895ec4017",
+    "foreign.yaml": "30001a651892732afed8d2c6787c25b79950992a364232848dd06d3c4026a16f",
     "Unified-Shadowrocket.conf": "7b3c797466e4feec902ad8ec8e3a3493d2b03c941e31040d2a3971420eecaa42"
   }
 }
