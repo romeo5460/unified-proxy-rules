@@ -1,15 +1,15 @@
 {
-  "fetched_utc": "2026-12-18T01:37:19.975610+00:00",
+  "fetched_utc": "2026-12-19T01:28:29.658089+00:00",
   "sources": {
     "ai": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml",
-      "sha256": "5dd77291fb5b11c04ea9d6978ad4eec6e4c57f3ae949b63f04bb6185162583fe",
+      "sha256": "fc9c0b49b5e3547a731d5eeee10aa6eb7a348fda53686f40479b179a83f0b7a4",
       "entries": 241
     },
     "foreign": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
-      "sha256": "46d048dee6dd730584e962178643ee61535657e894c4095a3aec82ccad73f9c6",
-      "entries": 27280
+      "sha256": "672679ce109fb995e8379ef1df6da4292aabe79ee909b00c64d2b1f99c54ad6c",
+      "entries": 26810
     },
     "cn": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml",
@@ -28,8 +28,8 @@
     },
     "service-apple-music": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music.yaml",
-      "sha256": "383401f7000237d26c33e12896279f86e5af0454ac57f6a147836125f930fc75",
-      "entries": 18
+      "sha256": "c438d93f2919ce190d9238ff51335bf8c0eded670a02cdf655cdb4090aeeae9d",
+      "entries": 19
     }
   }
 }
