@@ -1,9 +1,9 @@
 {
-  "fetched_utc": "2026-12-23T02:40:51.631519+00:00",
+  "fetched_utc": "2026-12-24T02:50:14.643515+00:00",
   "sources": {
     "ai": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml",
-      "sha256": "5d0f339fe6ca72981433af320c74751239d23f54cd3ffc645935fc45e2b7f73b",
+      "sha256": "5d1f7353a7916a20aa937d27a6803b1a4d10850d7ae7013a7edb5b74d45d5f59",
       "entries": 250
     },
     "foreign": {
