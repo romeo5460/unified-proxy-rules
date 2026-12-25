@@ -1,34 +1,34 @@
 {
-  "fetched_utc": "2026-12-24T02:50:14.643515+00:00",
+  "fetched_utc": "2026-12-25T02:41:26.491421+00:00",
   "sources": {
     "ai": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml",
-      "sha256": "5d1f7353a7916a20aa937d27a6803b1a4d10850d7ae7013a7edb5b74d45d5f59",
+      "sha256": "707514a1254b6724ea864b0a540b0fd38eb9b64ad361dc7daa55c46c17f82c98",
       "entries": 250
     },
     "foreign": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
-      "sha256": "2819d11e8d48f868dd36d4e3c1958289bad63a79ec9cdbaed26b2f8106bbb359",
-      "entries": 26855
+      "sha256": "86fa36f1cff7665a8289f74526fc9c8a0f6ba25e9e2073be24e49362eb3256cf",
+      "entries": 26942
     },
     "cn": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml",
-      "sha256": "f03c301bc6ef21349da52b377e164aa1518f5549188575bc08b4e4436651b620",
-      "entries": 110177
+      "sha256": "50daff4fd170e2a1a46292a3a4664405a028340c5e420f632089c9347600b152",
+      "entries": 108733
     },
     "cn-ip": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml",
-      "sha256": "8ccb4651dd4e6782914be3ab42cfaced954796d8e21a43e15fceed48fa2f27ae",
-      "entries": 5427
+      "sha256": "a7bc840a24b8e1ec60240d746ee3de97b1dcf4fdf1b588532f9c44712751f7f6",
+      "entries": 5404
     },
     "service-steam": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.yaml",
-      "sha256": "47ad4e79ea85ae5c2d31cd9b8d7d9e5206cc09d371dba11d8d20e10d9da720c9",
+      "sha256": "2fe59200f89191135df554e35e22ad0aae165cad1984372dc494a13556085700",
       "entries": 61
     },
     "service-apple-music": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music.yaml",
-      "sha256": "c438d93f2919ce190d9238ff51335bf8c0eded670a02cdf655cdb4090aeeae9d",
+      "sha256": "c90ec1bdc24c7d4a28ca983592ff321d94fe40588e709b1988cfce53ec68df91",
       "entries": 19
     }
   }
